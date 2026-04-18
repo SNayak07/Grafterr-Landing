@@ -9,7 +9,7 @@
 
   /* Gradients */
   --gradient-headline: linear-gradient(90deg, #3b82f6 0%, #f97316 100%);
-  --gradient-cta: linear-gradient(120deg, #3b82f6 0%, #f97316 100%);
+  --gradient-cta: linear-gradient(120deg, #5895F0 0%, #F1B662 100%);
   --gradient-cta-hover: linear-gradient(90deg, #ea6c00 0%, #d97706 100%);
 
   /* Accent colors */
@@ -17,7 +17,7 @@
   --color-accent-orange: #f97316;
   --color-accent-teal: #4ecdc4;
   --color-accent-coral: #ff6b6b;
-  --color-grafterr-orange: #f97316;
+  --color-grafterr-orange: #777777;
 
   /* Typography */
   --font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
