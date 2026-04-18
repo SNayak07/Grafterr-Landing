@@ -1,0 +1,79 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "/images/grafterr-logo.svg",
+      "alt": "Grafterr"
+    },
+    "links": [
+      { "id": "products", "label": "Products", "href": "#products" },
+      { "id": "solutions", "label": "Solutions", "href": "#solutions" }
+    ],
+    "cta": {
+      "label": "Get started",
+      "href": "#get-started"
+    }
+  },
+  "hero": {
+    "headlinePrefix": "Looking for a new",
+    "headlineGradient": "technology provider?",
+    "subheadline": "Explore our <strong>success stories</strong> to see how businesses like yours have transformed with Grafterr's technology.",
+    "cta": {
+      "label": "Learn more",
+      "href": "#learn-more"
+    },
+    "decorativeShapes": [
+      {
+        "id": "teal-circle",
+        "type": "circle",
+        "color": "#4ECDC4",
+        "size": 28,
+        "position": { "top": "42%", "left": "8%" }
+      },
+      {
+        "id": "coral-rect",
+        "type": "rectangle",
+        "color": "#FF6B6B",
+        "width": 18,
+        "height": 24,
+        "position": { "top": "40%", "right": "8%" }
+      }
+    ]
+  },
+  "featuresSection": {
+    "title": "More ways",
+    "titleAccent": "Grafterr",
+    "titleSuffix": "can help you grow your business",
+    "subtitle": "An award-winning, end-to-end restaurant technology & payments platform, designed to streamline food service and automate complex venue operations",
+    "products": [
+      {
+        "id": "pos",
+        "title": "Point of sale",
+        "description": "A powerful POS system built for speed and simplicity. Handle orders, payments, and more — all in one place.",
+        "image": "/images/pos-device.svg",
+        "imageAlt": "Point of Sale device showing food ordering interface"
+      },
+      {
+        "id": "self-service",
+        "title": "Self-service",
+        "description": "Let customers order at their own pace with our intuitive self-service kiosks, reducing wait times and boosting order accuracy.",
+        "image": "/images/self-service-kiosk.svg",
+        "imageAlt": "Self-service kiosk with ordering screen"
+      },
+      {
+        "id": "kitchen",
+        "title": "Kitchen management",
+        "description": "Keep your kitchen running smoothly with real-time order tracking, smart routing, and instant updates across all stations.",
+        "image": "/images/kitchen-display.svg",
+        "imageAlt": "Kitchen management display showing order queue"
+      }
+    ]
+  },
+  "carousel": {
+    "itemsPerView": {
+      "mobile": 1,
+      "tablet": 2,
+      "desktop": 3
+    },
+    "showArrows": true
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" fill="none">
+  <!-- Monitor frame -->
+  <rect x="10" y="10" width="280" height="190" rx="12" fill="#1e1e2e"/>
+  <rect x="14" y="14" width="272" height="182" rx="9" fill="#111"/>
+  <!-- Stand -->
+  <rect x="130" y="198" width="40" height="16" rx="3" fill="#2d2d2d"/>
+  <rect x="115" y="212" width="70" height="8" rx="4" fill="#1a1a1a"/>
+  <!-- KDS screen -->
+  <rect x="18" y="18" width="264" height="174" rx="7" fill="#0a0a14"/>
+  <!-- Header bar -->
+  <rect x="18" y="18" width="264" height="24" rx="7" fill="#1e3a5f"/>
+  <rect x="18" y="30" width="264" height="12" fill="#1e3a5f"/>
+  <text x="28" y="34" font-family="sans-serif" font-size="9" font-weight="700" fill="#60a5fa">Kitchen Display</text>
+  <text x="220" y="34" font-family="sans-serif" font-size="9" fill="#94a3b8">Live</text>
+  <circle cx="215" cy="31" r="4" fill="#22c55e"/>
+
+  <!-- Order columns -->
+  <!-- Col 1: New -->
+  <rect x="22" y="46" width="78" height="16" rx="4" fill="#1e3a5f"/>
+  <text x="30" y="58" font-family="sans-serif" font-size="8" font-weight="600" fill="#60a5fa">NEW (3)</text>
+  <rect x="22" y="66" width="78" height="50" rx="5" fill="#1e293b"/>
+  <text x="28" y="80" font-family="sans-serif" font-size="7" fill="#e2e8f0">#101 - Table 4</text>
+  <text x="28" y="91" font-family="sans-serif" font-size="7" fill="#94a3b8">2x Burger</text>
+  <text x="28" y="101" font-family="sans-serif" font-size="7" fill="#94a3b8">1x Fries</text>
+  <text x="28" y="113" font-family="sans-serif" font-size="6" fill="#f59e0b">2 min ago</text>
+  <rect x="22" y="120" width="78" height="44" rx="5" fill="#1e293b"/>
+  <text x="28" y="134" font-family="sans-serif" font-size="7" fill="#e2e8f0">#102 - Table 7</text>
+  <text x="28" y="145" font-family="sans-serif" font-size="7" fill="#94a3b8">3x Pizza</text>
+  <text x="28" y="160" font-family="sans-serif" font-size="6" fill="#f59e0b">4 min ago</text>
+
+  <!-- Col 2: In Progress -->
+  <rect x="112" y="46" width="78" height="16" rx="4" fill="#3b2d00"/>
+  <text x="116" y="58" font-family="sans-serif" font-size="8" font-weight="600" fill="#fbbf24">COOKING (2)</text>
+  <rect x="112" y="66" width="78" height="50" rx="5" fill="#1e293b"/>
+  <text x="118" y="80" font-family="sans-serif" font-size="7" fill="#e2e8f0">#099 - Table 2</text>
+  <text x="118" y="91" font-family="sans-serif" font-size="7" fill="#94a3b8">1x Steak</text>
+  <text x="118" y="101" font-family="sans-serif" font-size="7" fill="#94a3b8">2x Salad</text>
+  <text x="118" y="113" font-family="sans-serif" font-size="6" fill="#ef4444">8 min ago</text>
+  <rect x="112" y="120" width="78" height="44" rx="5" fill="#1e293b"/>
+  <text x="118" y="134" font-family="sans-serif" font-size="7" fill="#e2e8f0">#100 - Table 5</text>
+  <text x="118" y="145" font-family="sans-serif" font-size="7" fill="#94a3b8">2x Pasta</text>
+  <text x="118" y="160" font-family="sans-serif" font-size="6" fill="#ef4444">11 min ago</text>
+
+  <!-- Col 3: Ready -->
+  <rect x="202" y="46" width="78" height="16" rx="4" fill="#052e16"/>
+  <text x="210" y="58" font-family="sans-serif" font-size="8" font-weight="600" fill="#4ade80">READY (1)</text>
+  <rect x="202" y="66" width="78" height="50" rx="5" fill="#14532d" opacity="0.6"/>
+  <text x="208" y="80" font-family="sans-serif" font-size="7" fill="#bbf7d0">#098 - Table 1</text>
+  <text x="208" y="91" font-family="sans-serif" font-size="7" fill="#86efac">1x Soup</text>
+  <text x="208" y="101" font-family="sans-serif" font-size="7" fill="#86efac">2x Bread</text>
+  <text x="208" y="113" font-family="sans-serif" font-size="6" fill="#4ade80">✓ Ready</text>
+</svg>
